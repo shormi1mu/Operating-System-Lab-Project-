@@ -5,8 +5,10 @@
 #include <iostream>
 #include <algorithm>
 #include <cctype>
+#include <iomanip>
 
 std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
+
     std::vector<ProcessInfo> processes;
 
     DIR* directory = opendir("/proc");
@@ -17,6 +19,7 @@ std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
     struct dirent* entry;
 
     while ((entry = readdir(directory)) != nullptr) {
+
         if (!std::isdigit(entry->d_name[0]))
             continue;
 
@@ -24,7 +27,8 @@ std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
 
         try {
             pid = std::stoi(entry->d_name);
-        } catch (...) {
+        }
+        catch (...) {
             continue;
         }
 
@@ -37,6 +41,7 @@ std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
             continue;
 
         ProcessInfo process{};
+
         process.pid = pid;
         process.state = '?';
         process.memoryKB = 0;
@@ -44,17 +49,22 @@ std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
         std::string line;
 
         while (std::getline(file, line)) {
+
             if (line.rfind("Name:", 0) == 0) {
                 process.name = line.substr(6);
             }
+
             else if (line.rfind("State:", 0) == 0) {
                 process.state = line[7];
             }
+
             else if (line.rfind("VmRSS:", 0) == 0) {
+
                 try {
                     process.memoryKB =
                         std::stol(line.substr(6));
-                } catch (...) {
+                }
+                catch (...) {
                     process.memoryKB = 0;
                 }
             }
@@ -64,10 +74,44 @@ std::vector<ProcessInfo> ProcessMonitor::getProcesses() {
     }
 
     closedir(directory);
+
     return processes;
 }
 
+
+// Display all processes
+
+void ProcessMonitor::displayProcesses() {
+
+    auto processes = getProcesses();
+
+    std::cout << "\n========== PROCESS LIST ==========\n";
+
+    std::cout << std::left
+              << std::setw(10) << "PID"
+              << std::setw(25) << "NAME"
+              << std::setw(10) << "STATE"
+              << "RAM(MB)\n";
+
+    for (const auto& p : processes) {
+
+        std::cout << std::left
+                  << std::setw(10) << p.pid
+                  << std::setw(25) << p.name
+                  << std::setw(10) << p.state
+                  << p.memoryKB / 1024.0
+                  << "\n";
+    }
+
+    std::cout << "Total Processes: "
+              << processes.size() << "\n";
+}
+
+
+// Display Top N RAM processes
+
 void ProcessMonitor::displayTopMemory(int count) {
+
     auto processes = getProcesses();
 
     std::sort(
@@ -79,11 +123,13 @@ void ProcessMonitor::displayTopMemory(int count) {
     );
 
     std::cout << "\n--- Top Processes by RAM ---\n";
+
     std::cout << "PID\tNAME\t\tSTATE\tRAM(MB)\n";
 
     int limit = std::min(count, (int)processes.size());
 
     for (int i = 0; i < limit; i++) {
+
         const auto& p = processes[i];
 
         std::cout << p.pid << "\t"
@@ -92,4 +138,23 @@ void ProcessMonitor::displayTopMemory(int count) {
                   << p.memoryKB / 1024.0
                   << "\n";
     }
+}
+
+
+// Count Zombie Processes
+
+int ProcessMonitor::getZombieCount() {
+
+    auto processes = getProcesses();
+
+    int zombieCount = 0;
+
+    for (const auto& p : processes) {
+
+        if (p.state == 'Z') {
+            zombieCount++;
+        }
+    }
+
+    return zombieCount;
 }
