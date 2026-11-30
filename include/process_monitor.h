@@ -14,7 +14,9 @@ struct ProcessInfo {
 class ProcessMonitor {
 public:
     std::vector<ProcessInfo> getProcesses();
+    void displayProcesses();
     void displayTopMemory(int count = 5);
+    int getZombieCount();
 };
 
 #endif
