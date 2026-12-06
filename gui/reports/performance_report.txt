@@ -1,0 +1,15 @@
+====================================
+     ResourceWatch Performance Report
+====================================
+
+Total Samples: 41
+
+Average CPU Usage: 1.14%
+Average RAM Usage: 30.76%
+Average Disk Usage: 19.82%
+
+Peak CPU Usage: 5.33%
+Peak RAM Usage: 30.99%
+Peak Disk Usage: 19.82%
+
+Bottleneck Summary:
