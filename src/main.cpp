@@ -15,6 +15,12 @@
 #include <chrono>
 #include <csignal>
 
+volatile sig_atomic_t monitoring = 1;
+
+void stopMonitoring(int signal) {
+    monitoring = 0;
+}
+
 int main() {
     CPUMonitor cpu;
     MemoryMonitor ram;
@@ -42,11 +48,14 @@ int main() {
         std::cout << "4. Start Continuous Monitoring\n";
         std::cout << "5. Exit\n";
         std::cout << "6. Generate Performance Report\n";
+        std::cout << "7. Show Process List\n";
+        std::cout << "8. Show Zombie Process Count\n";
         std::cout << "Choice: ";
 
         std::cin >> choice;
 
         switch (choice) {
+
         case 1: {
             cpuUsage = cpu.getUsage();
             ramUsage = ram.getUsage();
@@ -102,7 +111,10 @@ int main() {
         case 4: {
             std::cout << "Monitoring started. Press Ctrl+C to stop.\n";
 
-            while (true) {
+            monitoring = 1;
+            auto previousHandler = std::signal(SIGINT, stopMonitoring);
+
+            while (monitoring) {
                 cpuUsage = cpu.getUsage();
                 ramUsage = ram.getUsage();
                 diskUsage = disk.getUsage();
@@ -119,6 +131,9 @@ int main() {
                 );
             }
 
+            std::signal(SIGINT, previousHandler);
+
+            std::cout << "\nMonitoring stopped.\n";
             break;
         }
 
@@ -127,8 +142,17 @@ int main() {
             break;
 
         case 6:
-    report.generate();
-    break;
+            report.generate();
+            break;
+
+        case 7:
+            processes.displayProcesses();
+            break;
+
+        case 8:
+            std::cout << "\nZombie Processes: "
+                      << processes.getZombieCount() << "\n";
+            break;
 
         default:
             std::cout << "Invalid choice.\n";
