@@ -48,6 +48,20 @@ tests on critical system processes.
 -   **Status:**  RUN
 -   **Evidence:** ![CPU Monitoring](screenshots/cpu.jpeg)
 
+## TC-02: Memory Usage Monitoring
+
+-   **Objective:** Verify that the application displays RAM utilization.
+-   **Precondition:** ResourceWatch is running on Linux.
+-   **Steps:**
+    1.  Open the Dashboard.
+    2.  Observe the memory/RAM usage card.
+    3.  Wait for at least two refreshes.
+-   **Expected Result:** RAM usage is displayed and updates
+    periodically.
+-   **Actual Result:** To be recorded after execution.
+-   **Status:**  RUN
+-   **Evidence:** `tests/screenshots/TC-02-memory.png`
+  
 ## TC-03: Disk Usage Monitoring
 
 -   **Objective:** Verify that the application displays disk
