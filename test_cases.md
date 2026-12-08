@@ -46,7 +46,7 @@ tests on critical system processes.
     periodically.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-02-memory.png`
+-   **Evidence:** ![CPU Monitoring](screenshots/cpu.jpeg)
 
 ## TC-03: Disk Usage Monitoring
 
