@@ -169,7 +169,7 @@ Shows CPU, RAM, and disk utilization along with system load averages for 1, 5, a
 
 Monitors CPU, RAM, and disk usage against configured thresholds and displays warnings after consecutive high-usage samples.
 
-
+![Bottleneck Detection](screenshots/Bottleneck%20Detection.jpeg)
 
 ### 5. Performance Reports
 
