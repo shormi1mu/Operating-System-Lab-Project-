@@ -424,3 +424,16 @@ This project was collaboratively developed by three students from the Department
 5. [ISO C++](https://isocpp.org/)
 
 ---
+## 🔗 Project Repository
+
+**GitHub:** https://github.com/shormi1mu/Operating-System-Lab-Project-
+
+---
+
+<p align="center">
+  <b>ResourceWatch</b><br>
+  Understanding and Monitoring Linux System Resources.<br><br>
+  Developed as an Operating System Lab Project<br>
+  Department of Computer Science and Engineering<br>
+  Metropolitan University
+</p>
