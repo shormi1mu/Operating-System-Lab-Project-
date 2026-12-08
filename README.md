@@ -300,3 +300,38 @@ Install the Qt 6 base and Qt 6 Charts development packages compatible with your 
 ```bash
 git clone https://github.com/shormi1mu/Operating-System-Lab-Project-.git
 ```
+### Step 4: Navigate to the Project Directory
+
+```bash
+cd Operating-System-Lab-Project-
+```
+
+---
+
+## ▶️ Build and Run
+
+Navigate to the GUI directory:
+
+```bash
+cd gui
+```
+
+### Build the Project
+
+```bash
+cmake -S . -B build
+```
+
+```bash
+cmake --build build -j$(nproc)
+```
+
+### Run the Application
+
+```bash
+./build/ResourceWatchGUI
+```
+
+**Note:** The executable name and build output path should match the final CMake configuration.
+
+---
