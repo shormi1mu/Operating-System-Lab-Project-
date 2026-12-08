@@ -8,3 +8,21 @@ It provides a graphical interface for monitoring CPU, RAM, disk usage, running p
 Built using *C++17, Qt 6, and Linux system interfaces*, ResourceWatch helps users understand system performance and identify potential resource bottlenecks.
 
 ---
+## 📌 Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Project Objectives](#-project-objectives)
+- [Project Features](#-project-features)
+- [Project Preview](#-project-preview)
+- [Technologies Used](#-technologies-used)
+- [System Architecture](#-system-architecture)
+- [Project Structure](#-project-structure)
+- [Installation](#-installation)
+- [Build and Run](#-build-and-run)
+- [Operating System Concepts](#-operating-system-concepts)
+- [Testing and Results](#-testing-and-results)
+- [Team Members and Contributions](#-team-members-and-contributions)
+- [Limitations](#-limitations)
+- [Future Improvements](#-future-improvements)
+- [References](#-references)
+---
