@@ -197,7 +197,7 @@ tests on critical system processes.
     whether equality triggers an alert until verified.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:**  ![Bottleneck Threshold](screenshots/Bottleneck%20Threshold.jpeg)
+-   **Evidence:** ![Bottleneck Threshold](screenshots/Bottleneck%20Treshold.jpeg)
 
 ## TC-11: Consecutive High-Usage Detection
 
