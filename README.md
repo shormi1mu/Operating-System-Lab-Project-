@@ -397,3 +397,12 @@ This project was collaboratively developed by three students from the Department
 | MD. Nahidul Islam | 242-115-279 | Frontend/GUI Development and Analysis Report Generation |
 
 ---
+## ⚠️ Limitations
+
+- The application is Linux-specific because it relies on Linux `/proc` and process signals.
+- Periodic resource sampling may not capture very short-lived resource spikes.
+- Bottleneck detection uses thresholds rather than advanced prediction.
+- Process-control operations depend on user permissions and process states.
+- Performance reports provide basic summary statistics rather than advanced analytics.
+
+---
