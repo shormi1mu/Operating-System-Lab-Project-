@@ -35,7 +35,7 @@ tests on critical system processes.
     graph/card refreshes without crashing.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** 
+-   **Evidence:** ![CPU Monitoring](cpu.jpeg)
 
 ## TC-02: Memory Usage Monitoring
 
