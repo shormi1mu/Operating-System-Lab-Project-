@@ -75,7 +75,7 @@ tests on critical system processes.
     application remains responsive.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-03-disk.png`
+-   **Evidence:** ![Disk Monitoring](screenshots/disk.jpeg)
 
 ## TC-04: Process List Display
 
@@ -122,7 +122,7 @@ tests on critical system processes.
     should not crash.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-06-no-search-match.png`
+-   **Evidence:** ![Process Search No Match](screenshots/Process%20Search-No%20match.jpeg)
 
 ## TC-07: Process List Refresh
 
@@ -136,7 +136,7 @@ tests on critical system processes.
 -   **Expected Result:** The process table refreshes and remains usable.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-07-refresh.png`
+-   **Evidence:** ![Process List Refresh](screenshots/Process%20List%20Refresh.jpeg)
 
 ## TC-08: Stop and Continue a Safe Test Process
 
@@ -250,8 +250,7 @@ tests on critical system processes.
     information based on the available log data.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:** RUN
--   **Evidence:** `reports/performance_report.txt` and
-    `tests/screenshots/TC-13-report.png`
+-   **Evidence:** ![Performance Report](screenshots/performance%20report.jpeg)
 
 ## TC-14: Snapshot Comparison
 
