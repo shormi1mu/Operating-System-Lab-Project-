@@ -158,7 +158,7 @@ tests on critical system processes.
     ResourceWatch remains responsive.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-08-process-control.png`
+-   **Evidence:** ![SC](screenshots/SC%20.jpeg)
 
 ## TC-09: Zombie Process Count Display
 
@@ -216,7 +216,7 @@ tests on critical system processes.
     consecutive-sample rule. Record the actual observations.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:** RUN
--   **Evidence:** 
+-   **Evidence:** ![High Usage](screenshots/high%20usage.jpeg)
 
 ## TC-12: CSV Resource Logging
 
@@ -233,8 +233,7 @@ tests on critical system processes.
     recorded time, CPU, RAM and disk values.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:** RUN
--   **Evidence:** `data/resource_history.csv` and
-    `tests/screenshots/TC-12-logging.png`
+-   **Evidence:** ![CSV](screenshots/csv.jpeg)
 
 ## TC-13: Performance Report Generation
 
