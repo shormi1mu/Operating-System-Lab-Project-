@@ -335,3 +335,22 @@ cmake --build build -j$(nproc)
 **Note:** The executable name and build output path should match the final CMake configuration.
 
 ---
+## 📚 Operating System Concepts
+
+This project demonstrates several important Operating System concepts.
+
+**1. Process Management**
+
+Process enumeration, process states, process identifiers, zombie-process detection, and process-control signals.
+
+**2. Memory Management**
+
+Monitoring system memory utilization and displaying process memory information.
+
+**3. CPU and System Utilization**
+
+Sampling CPU activity and observing system resource consumption over time.
+
+**4. File Systems and Kernel Interfaces**
+
+Using Linux `/proc` to access system information and CSV files to store resource history.
