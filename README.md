@@ -386,3 +386,14 @@ The project report documents 12 functional test scenarios covering the applicati
 **Testing Note:** These test cases represent the documented test plan. Actual execution results and supporting screenshots or logs should be added before claiming that all tests have passed.
 
 ---
+## 👥 Team Members and Contributions
+
+This project was collaboratively developed by three students from the Department of Computer Science and Engineering, Metropolitan University.
+
+| Team Member | Student ID | Contribution |
+|---|---|---|
+| Nahida Islam Shormi | 242-115-287 | Backend Implementation (System Monitoring) |
+| Taiba Chowdhury | 242-115-280 | Backend Implementation (Process Monitoring) |
+| MD. Nahidul Islam | 242-115-279 | Frontend/GUI Development and Analysis Report Generation |
+
+---
