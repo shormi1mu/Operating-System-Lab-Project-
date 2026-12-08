@@ -240,3 +240,63 @@ Linux Kernel / System Interfaces
 
 
 ---
+## 📂 Project Structure
+
+The following shows the main project directories and generated output files.
+
+```text
+ResourceWatch/
+│
+├── gui/
+│   └── CMakeLists.txt
+│
+├── data/
+│   └── resource_history.csv
+│
+├── reports/
+│   └── performance_report.txt
+│
+├── screenshots/
+│   ├── dashboard.jpg
+│   ├── process-manager.jpg
+│   ├── system-resources.jpg
+│   ├── bottleneck-detection.jpg
+│   ├── performance-reports.jpg
+│   └── snapshot-comparison.jpg
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Prerequisites
+
+Before building ResourceWatch, make sure your Linux system has:
+
+- Ubuntu or another compatible Linux distribution.
+- GCC / G++ compiler.
+- CMake.
+- Qt 6 development files.
+- Qt 6 Charts development files.
+
+### Step 1: Update System Packages
+
+```bash
+sudo apt update
+```
+
+### Step 2: Install Build Tools
+
+```bash
+sudo apt install build-essential cmake
+```
+
+Install the Qt 6 base and Qt 6 Charts development packages compatible with your Ubuntu version.
+
+### Step 3: Clone the Repository
+
+```bash
+git clone https://github.com/shormi1mu/Operating-System-Lab-Project-.git
+```
