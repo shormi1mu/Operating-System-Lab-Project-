@@ -415,3 +415,12 @@ This project was collaboratively developed by three students from the Department
 - Explore support for additional operating systems through platform-specific monitoring modules.
 
 ---
+## 📖 References
+
+1. Linux man-pages – [proc(5): Process Information Pseudo-filesystem](https://man7.org/linux/man-pages/man5/proc.5.html)
+2. Linux man-pages – [kill(2): Send a Signal to a Process](https://man7.org/linux/man-pages/man2/kill.2.html)
+3. [Qt Documentation](https://doc.qt.io/)
+4. [CMake Documentation](https://cmake.org/documentation/)
+5. [ISO C++](https://isocpp.org/)
+
+---
