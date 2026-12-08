@@ -162,13 +162,14 @@ Displays running processes with PID, process name, state, and RAM usage. Support
 
 Shows CPU, RAM, and disk utilization along with system load averages for 1, 5, and 15 minutes.
 
-![ResourceWatch System Resources](screenshots/system-resources.jpg)
+![System Resources](screenshots/System%20Resources.jpeg)
+
 
 ### 4. Bottleneck Detection
 
 Monitors CPU, RAM, and disk usage against configured thresholds and displays warnings after consecutive high-usage samples.
 
-![ResourceWatch Bottleneck Detection](screenshots/bottleneck-detection.jpg)
+
 
 ### 5. Performance Reports
 
