@@ -180,8 +180,7 @@ Records resource history in CSV format and generates performance reports contain
 
 Captures and compares system resource snapshots to identify changes in CPU, RAM, and disk utilization.
 
-![ResourceWatch Snapshot Comparison](screenshots/snapshot-comparison.jpg)
-
+![Snapshot Comparison](screenshots/SnapshotComparison.jpeg)
 ---
 
 ## 🛠️ Technologies Used
