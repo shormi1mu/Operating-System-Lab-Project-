@@ -156,7 +156,7 @@ Displays real-time CPU, RAM, and disk utilization with graphical resource histor
 
 Displays running processes with PID, process name, state, and RAM usage. Supports process search, refresh, Kill, Stop, and Continue operations.
 
-![ResourceWatch Process Manager](screenshots/process-manager.jpg)
+![Process Manager](screenshots/Process%20Manager.jpeg)
 
 ### 3. System Resources
 
