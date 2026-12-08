@@ -283,7 +283,7 @@ tests on critical system processes.
     and disappear; the application remains responsive.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** ![Application Resource](screenshots/application%20resource%20during.jpeg)
+-   **Evidence:** ![Application Resource](screenshots/application%20resource%20during%20.jpeg)
 
 ------------------------------------------------------------------------
 
