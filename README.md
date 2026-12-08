@@ -150,7 +150,7 @@ The following screenshots demonstrate the actual ResourceWatch application inter
 
 Displays real-time CPU, RAM, and disk utilization with graphical resource history charts.
 
-![ResourceWatch System Dashboard](screenshots/dashboard.jpg)
+![Dashboard](screenshots/Dashboard.jpeg)
 
 ### 2. Process Manager
 
