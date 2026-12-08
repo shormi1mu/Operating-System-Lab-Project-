@@ -122,7 +122,8 @@ tests on critical system processes.
     should not crash.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** ![Process Search No Match](screenshots/Process%20Search-%20No%20match.jpeg)
+-   **Evidence:**-
+![Process Search No Match](screenshots/Process%20Search-No%20match.jpeg)
 
 ## TC-07: Process List Refresh
 
