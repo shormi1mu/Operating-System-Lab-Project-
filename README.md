@@ -141,3 +141,102 @@ A warning appears after 3 consecutive high-usage samples.
 - Identify the most changed resource.
 
 ---
+
+## 🖥️ Project Preview
+
+The following screenshots demonstrate the actual ResourceWatch application interface and its major functionalities.
+
+### 1. System Dashboard
+
+Displays real-time CPU, RAM, and disk utilization with graphical resource history charts.
+
+![ResourceWatch System Dashboard](screenshots/dashboard.jpg)
+
+### 2. Process Manager
+
+Displays running processes with PID, process name, state, and RAM usage. Supports process search, refresh, Kill, Stop, and Continue operations.
+
+![ResourceWatch Process Manager](screenshots/process-manager.jpg)
+
+### 3. System Resources
+
+Shows CPU, RAM, and disk utilization along with system load averages for 1, 5, and 15 minutes.
+
+![ResourceWatch System Resources](screenshots/system-resources.jpg)
+
+### 4. Bottleneck Detection
+
+Monitors CPU, RAM, and disk usage against configured thresholds and displays warnings after consecutive high-usage samples.
+
+![ResourceWatch Bottleneck Detection](screenshots/bottleneck-detection.jpg)
+
+### 5. Performance Reports
+
+Records resource history in CSV format and generates performance reports containing average and peak resource utilization.
+
+![ResourceWatch Performance Reports](screenshots/performance-reports.jpg)
+
+### 6. Snapshot Comparison
+
+Captures and compares system resource snapshots to identify changes in CPU, RAM, and disk utilization.
+
+![ResourceWatch Snapshot Comparison](screenshots/snapshot-comparison.jpg)
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| C++17 | Core programming language |
+| Qt 6 Widgets | Graphical user interface |
+| Qt 6 Charts | Resource visualization and charts |
+| CMake | Build system |
+| GCC / G++ | C++ compiler |
+| Linux /proc | System and process information |
+| Linux Signals | Process control |
+| CSV | Resource history storage |
+
+*Target Platform:* Linux (Ubuntu)
+
+---
+
+## 🏗️ System Architecture
+
+ResourceWatch follows a modular architecture consisting of monitoring, analysis, logging, and graphical interface components.
+
+| Module | Responsibility |
+|---|---|
+| Qt 6 GUI | Dashboard, charts, process table, controls, settings, reports, and snapshots |
+| CPU Monitor | Collect CPU utilization information |
+| Memory Monitor | Collect memory utilization information |
+| Disk Monitor | Collect disk utilization information |
+| Process Monitor | Read process information from /proc |
+| Load Monitor | Read system load averages |
+| Bottleneck Detector | Analyze resource samples against configured thresholds |
+| Logger and Report Generator | Store CSV history and generate performance reports |
+| Snapshot Comparison | Compare CPU, RAM, and disk measurements |
+| Process Control | Send supported signals to selected processes |
+
+### Data Flow
+
+text
+Linux Kernel / System Interfaces
+              |
+              v
+      Monitoring Modules
+              |
+              v
+   Analysis and Logging Modules
+              |
+              v
+            Qt GUI
+              |
+       +------+------+
+       |             |
+       v             v
+   CSV History   Performance
+                   Report
+
+
+---
