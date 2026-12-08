@@ -174,7 +174,7 @@ tests on critical system processes.
     handles a zero count correctly.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-09-zombie-count.png`
+-   **Evidence:** ![Zombie Process Count](screenshots/Zombie%20Process%20Count%20Display.jpeg)
 
 ## TC-10: Bottleneck Threshold Boundary
 
@@ -197,7 +197,7 @@ tests on critical system processes.
     whether equality triggers an alert until verified.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-10-threshold-boundary.png`
+-   **Evidence:** ![Bottleneck Threshold](screenshots/Bottleneck%20Threshold.jpeg)
 
 ## TC-11: Consecutive High-Usage Detection
 
@@ -267,7 +267,7 @@ tests on critical system processes.
     the implementation.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:** RUN
--   **Evidence:** `tests/screenshots/TC-14-snapshot.png`
+-   **Evidence:** ![Snapshot Comparison](screenshots/snapshot%20comparison.jpeg)
 
 ## TC-15: Application Refresh During Process Changes
 
