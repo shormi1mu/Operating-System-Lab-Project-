@@ -105,7 +105,7 @@ tests on critical system processes.
     non-matching rows are filtered out.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-05-process-search.png`
+-   **Evidence:** ![Process Search Existing Name](screenshots/Process%20Search-Existing%20Name.jpeg)
 
 ## TC-06: Process Search -- No Match
 
@@ -216,7 +216,7 @@ tests on critical system processes.
     consecutive-sample rule. Record the actual observations.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:** RUN
--   **Evidence:** `tests/screenshots/TC-11-bottleneck.png`
+-   **Evidence:** 
 
 ## TC-12: CSV Resource Logging
 
@@ -284,7 +284,7 @@ tests on critical system processes.
     and disappear; the application remains responsive.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-15-process-change.png`
+-   **Evidence:** ![Application Resource](screenshots/application%20resource%20during.jpeg)
 
 ------------------------------------------------------------------------
 
