@@ -354,3 +354,35 @@ Sampling CPU activity and observing system resource consumption over time.
 **4. File Systems and Kernel Interfaces**
 
 Using Linux `/proc` to access system information and CSV files to store resource history.
+**5. Signals and Process Control**
+
+Using Linux process signals to stop, continue, and terminate selected processes.
+
+**6. System Load and Resource Contention**
+
+Monitoring load averages and identifying sustained high resource usage through threshold-based bottleneck detection.
+
+---
+
+## 🧪 Testing and Results
+
+The project report documents 12 functional test scenarios covering the application's main features.
+
+| Test ID | Test Area |
+|---|---|
+| TC-01 | CPU Monitoring |
+| TC-02 | RAM Monitoring |
+| TC-03 | Disk Monitoring |
+| TC-04 | Process Monitoring |
+| TC-05 | Process Search |
+| TC-06 | Process Refresh |
+| TC-07 | Stop and Continue Process |
+| TC-08 | Zombie Process Detection |
+| TC-09 | Bottleneck Detection |
+| TC-10 | CSV Resource Logging |
+| TC-11 | Performance Report Generation |
+| TC-12 | Snapshot Comparison |
+
+**Testing Note:** These test cases represent the documented test plan. Actual execution results and supporting screenshots or logs should be added before claiming that all tests have passed.
+
+---
