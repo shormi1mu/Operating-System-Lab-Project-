@@ -76,7 +76,7 @@ tests on critical system processes.
     PID, name, state and memory where available.
 -   **Actual Result:** To be recorded after execution.
 -   **Status:**  RUN
--   **Evidence:** `tests/screenshots/TC-04-process-list.png`
+-   **Evidence:** ![Process List Display](screenshots/Process%20List%20Display.jpeg)
 
 ## TC-05: Process Search -- Existing Name
 
