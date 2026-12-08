@@ -175,8 +175,7 @@ Monitors CPU, RAM, and disk usage against configured thresholds and displays war
 
 Records resource history in CSV format and generates performance reports containing average and peak resource utilization.
 
-![ResourceWatch Performance Reports](screenshots/performance-reports.jpg)
-
+![Performance Report](screenshots/PerformanceReport.jpeg)
 ### 6. Snapshot Comparison
 
 Captures and compares system resource snapshots to identify changes in CPU, RAM, and disk utilization.
