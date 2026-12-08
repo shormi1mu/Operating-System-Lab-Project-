@@ -34,7 +34,7 @@ tests on critical system processes.
 -   **Expected Result:** CPU usage is displayed as a percentage and the
     graph/card refreshes without crashing.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 
 -   **Objective:** Verify that the application displays RAM utilization.
 -   **Precondition:** ResourceWatch is running on Linux.
@@ -45,7 +45,7 @@ tests on critical system processes.
 -   **Expected Result:** RAM usage is displayed and updates
     periodically.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-02-memory.png`
 
 ## TC-03: Disk Usage Monitoring
@@ -60,7 +60,7 @@ tests on critical system processes.
 -   **Expected Result:** Disk usage is displayed as a percentage and the
     application remains responsive.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-03-disk.png`
 
 ## TC-04: Process List Display
@@ -75,7 +75,7 @@ tests on critical system processes.
 -   **Expected Result:** The table displays process information such as
     PID, name, state and memory where available.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-04-process-list.png`
 
 ## TC-05: Process Search -- Existing Name
@@ -90,7 +90,7 @@ tests on critical system processes.
 -   **Expected Result:** Matching process rows remain visible;
     non-matching rows are filtered out.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-05-process-search.png`
 
 ## TC-06: Process Search -- No Match
@@ -107,7 +107,7 @@ tests on critical system processes.
     is active; clearing the field restores the list. The application
     should not crash.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-06-no-search-match.png`
 
 ## TC-07: Process List Refresh
@@ -121,7 +121,7 @@ tests on critical system processes.
     3.  Observe whether the table is reloaded.
 -   **Expected Result:** The process table refreshes and remains usable.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-07-refresh.png`
 
 ## TC-08: Stop and Continue a Safe Test Process
@@ -143,7 +143,7 @@ tests on critical system processes.
 -   **Expected Result:** The selected test process stops and resumes;
     ResourceWatch remains responsive.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-08-process-control.png`
 
 ## TC-09: Zombie Process Count Display
@@ -159,7 +159,7 @@ tests on critical system processes.
 -   **Expected Result:** A zombie count is displayed and the application
     handles a zero count correctly.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-09-zombie-count.png`
 
 ## TC-10: Bottleneck Threshold Boundary
@@ -182,7 +182,7 @@ tests on critical system processes.
     rule. Record the observed behavior at the boundary; do not assume
     whether equality triggers an alert until verified.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-10-threshold-boundary.png`
 
 ## TC-11: Consecutive High-Usage Detection
@@ -201,7 +201,7 @@ tests on critical system processes.
 -   **Expected Result:** The application applies its configured
     consecutive-sample rule. Record the actual observations.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:** RUN
 -   **Evidence:** `tests/screenshots/TC-11-bottleneck.png`
 
 ## TC-12: CSV Resource Logging
@@ -218,7 +218,7 @@ tests on critical system processes.
 -   **Expected Result:** The CSV file contains a header and newly
     recorded time, CPU, RAM and disk values.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:** RUN
 -   **Evidence:** `data/resource_history.csv` and
     `tests/screenshots/TC-12-logging.png`
 
@@ -235,7 +235,7 @@ tests on critical system processes.
 -   **Expected Result:** A report file is generated and contains summary
     information based on the available log data.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:** RUN
 -   **Evidence:** `reports/performance_report.txt` and
     `tests/screenshots/TC-13-report.png`
 
@@ -252,7 +252,7 @@ tests on critical system processes.
     the two snapshots and identifies the largest change if supported by
     the implementation.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:** RUN
 -   **Evidence:** `tests/screenshots/TC-14-snapshot.png`
 
 ## TC-15: Application Refresh During Process Changes
@@ -270,7 +270,7 @@ tests on critical system processes.
 -   **Expected Result:** The process list updates as processes appear
     and disappear; the application remains responsive.
 -   **Actual Result:** To be recorded after execution.
--   **Status:** NOT RUN
+-   **Status:**  RUN
 -   **Evidence:** `tests/screenshots/TC-15-process-change.png`
 
 ------------------------------------------------------------------------
