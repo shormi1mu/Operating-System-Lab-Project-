@@ -427,6 +427,7 @@ This project was collaboratively developed by three students from the Department
 ## 🔗 Project Repository
 
 **GitHub:** https://github.com/shormi1mu/Operating-System-Lab-Project-
+**Demo Video:** https://youtu.be/QB5kOwDR75w?si=gHz3jBhAQSqZ8VXI
 
 ---
 
