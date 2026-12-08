@@ -406,3 +406,12 @@ This project was collaboratively developed by three students from the Department
 - Performance reports provide basic summary statistics rather than advanced analytics.
 
 ---
+## 🚀 Future Improvements
+
+- Add more detailed historical charts and filtering options.
+- Improve error handling for missing or inaccessible system data.
+- Introduce automated tests for boundary conditions and invalid inputs.
+- Provide configurable alerts and more detailed bottleneck explanations.
+- Explore support for additional operating systems through platform-specific monitoring modules.
+
+---
