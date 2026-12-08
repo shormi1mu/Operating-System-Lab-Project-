@@ -26,3 +26,27 @@ Built using *C++17, Qt 6, and Linux system interfaces*, ResourceWatch helps user
 - [Future Improvements](#-future-improvements)
 - [References](#-references)
 ---
+## 📖 Project Overview
+
+ResourceWatch is designed to simplify Linux system resource monitoring by collecting important system information and presenting it through a user-friendly desktop application.
+
+Instead of manually checking different system resources, users can monitor CPU, memory, disk, and process information from a single interface.
+
+The application also analyzes resource utilization to identify potential bottlenecks and stores resource history for basic performance analysis.
+
+### Project Information
+
+| Information | Details |
+|---|---|
+| Project Name | ResourceWatch |
+| Project Type | Operating System Lab Project |
+| Course Title | Operating System Lab |
+| Course Code | CSE-322 |
+| Programming Language | C++17 |
+| GUI Framework | Qt 6 |
+| Operating System | Linux / Ubuntu |
+| Build System | CMake |
+| University | Metropolitan University |
+| Department | Computer Science and Engineering |
+
+---
